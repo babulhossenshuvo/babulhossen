@@ -1,0 +1,645 @@
+{
+  "basic": {
+    "fullName": "Babul Hossen",
+    "professionalTitle": "Founder & CEO | Strategic Venture Architect | Business Strategist",
+    "tagline": "Architecting Scalable Ventures Through Strategic Digital Innovation",
+    "location": {
+      "city": "Savar",
+      "state": "Dhaka Division",
+      "country": "Bangladesh",
+      "countryCode": "BD"
+    },
+    "timezone": "Asia/Dhaka (GMT+6)",
+    "languages": [
+      "English",
+      "Bengali"
+    ],
+    "availability": "Open for Strategic Consulting & High-Impact Digital Ventures"
+  },
+  "contact": {
+    "gmail": "babulhossenshuvo@gmail.com",
+    "email": "babul@joldisoft.com",
+    "phone": "+8801858404743",
+    "website": "https://babulhossen.com",
+    "calendly": "https://calendly.com/babulhossen",
+    "whatsapp": "+8801858404743"
+  },
+  "social": {
+    "github": "https://github.com/babulhossenshuvo",
+    "linkedin": "https://www.linkedin.com/in/babulhossenshuvo/",
+    "twitter": "https://x.com/babulhossenshuv/",
+    "instagram": "https://www.instagram.com/babul_bhs/",
+    "facebook": "https://www.facebook.com/babulhossen.me/",
+    "youtube": "https://www.youtube.com/@babulhossenshuvo"
+  },
+  "freelancePlatforms": {
+    "fiverr": {
+      "url": "https://www.fiverr.com/babulhossen",
+      "level": "Level 2 Seller",
+      "rating": "5.0",
+      "completedOrders": "150+",
+      "responseTime": "1 hour",
+      "specialties": [
+        "Business App Development",
+        "Strategic Digital Solutions",
+        "Market-Ready MVPs",
+        "SEO Strategy"
+      ]
+    },
+    "upwork": {
+      "url": "https://www.upwork.com/freelancers/babulhossen",
+      "topRated": true,
+      "jobSuccess": "98%",
+      "totalEarnings": "$50,000+",
+      "hoursWorked": "2000+",
+      "specialties": [
+        "Product Management",
+        "Business Automation",
+        "E-commerce Strategy",
+        "Digital Transformation"
+      ]
+    },
+    "freelancer": {
+      "url": "https://www.freelancer.com/u/babulhossen",
+      "rating": "4.9/5",
+      "projectsCompleted": "80+",
+      "employerRating": "Excellent",
+      "specialties": [
+        "Startup Launch Consulting",
+        "Mobile App Strategy",
+        "Business Growth Tech"
+      ]
+    }
+  },
+  "currentPosition": {
+    "company": "Joldisoft Technologies",
+    "position": "Founder & CEO",
+    "type": "Entrepreneurship",
+    "startDate": "2022-06",
+    "endDate": "Present",
+    "duration": "2+ years",
+    "location": "Dhaka, Bangladesh",
+    "companyWebsite": "https://joldisoft.com",
+    "description": "Orchestrating the strategic vision of Joldisoft Technologies, bridging the gap between entrepreneurial innovation and technical execution for global enterprises.",
+    "responsibilities": [
+      "Defining long-term business strategy and identifying high-growth market opportunities",
+      "Leading cross-functional teams to deliver scalable digital products for global clients",
+      "Managing venture operations, branding, and client relationship management",
+      "Overseeing the development of enterprise-grade software solutions with a focus on ROI",
+      "Providing strategic consultancy for startups to build market-ready digital assets",
+      "Architecting business-driven technical ecosystems that drive operational efficiency"
+    ],
+    "achievements": [
+      "Transformed Joldisoft into a high-impact tech partner for international brands",
+      "Successfully launched 15+ profitable digital ventures for clients",
+      "Established a robust operational framework that increased efficiency by 40%",
+      "Built a diverse portfolio of strategic assets across multiple industries",
+      "Driving exponential growth through targeted digital transformation strategies"
+    ],
+    "technologies": [
+      "Business Automation",
+      "Growth Hacking",
+      "Digital Marketing",
+      "Strategic CRM",
+      "Enterprise Tech",
+      "Market Analysis"
+    ]
+  },
+  "freelanceCareer": {
+    "title": "Venture Builder & Strategic Tech Consultant",
+    "startDate": "2019-01",
+    "endDate": "Present",
+    "duration": "5+ years",
+    "platforms": [
+      "Fiverr",
+      "Upwork",
+      "Freelancer"
+    ],
+    "description": "Delivering high-performance digital services on global marketplaces, specializing in transforming business requirements into scalable app solutions.",
+    "statistics": {
+      "totalProjects": "280+",
+      "totalClients": "150+",
+      "totalRevenue": "$100,000+",
+      "clientSatisfaction": "99%",
+      "repeatClients": "45%"
+    },
+    "serviceCategories": [
+      "Entrepreneur-Led App Development",
+      "Business-First Product Management",
+      "E-commerce Growth Strategy",
+      "Digital Asset Orchestration",
+      "Venture Capital Readiness Tech",
+      "SEO-Driven Growth Strategy",
+      "Market-Dominant Web Platforms",
+      "Strategic Automation Systems"
+    ],
+    "notableClients": [
+      "Fast-growth startups in USA & UK",
+      "Scaling E-commerce ventures in Europe",
+      "Innovative Digital Agencies globally",
+      "Enterprise SMEs in South-East Asia"
+    ]
+  },
+  "previousExperience": [
+    {
+      "company": "XYZ Digital Solutions",
+      "position": "Project Lead & Strategist",
+      "type": "Full-time",
+      "startDate": "2020-03",
+      "endDate": "2022-05",
+      "duration": "2 years 2 months",
+      "location": "Dhaka, Bangladesh",
+      "description": "Spearheaded digital transformation projects with a focus on user experience and business alignment.",
+      "responsibilities": [
+        "Leading project lifecycles from conceptualization to market launch",
+        "Managing client expectations and translating business needs to dev tasks",
+        "Optimizing conversion rates and digital marketing performance",
+        "Developing strategic roadmaps for web platform evolution"
+      ],
+      "achievements": [
+        "Increased client retention by 30% through strategic advisory",
+        "Delivered 20+ high-impact web assets on schedule",
+        "Introduced agile project management for faster market iterations"
+      ]
+    },
+    {
+      "company": "ABC Tech Ltd",
+      "position": "Business Solutions Lead",
+      "type": "Full-time",
+      "startDate": "2018-06",
+      "endDate": "2020-02",
+      "duration": "1 year 8 months",
+      "location": "Dhaka, Bangladesh",
+      "description": "Focused on creating market-ready web solutions for diverse business sectors.",
+      "responsibilities": [
+        "Developing specialized web presence for local businesses",
+        "Providing strategic technical support for e-commerce growth",
+        "Fixing operational bottlenecks through digital fixes",
+        "Conducting business-tech synergy workshops"
+      ]
+    }
+  ],
+  "education": {
+    "degrees": [
+      {
+        "degree": "Bachelor of Business Administration (BBA) in Entrepreneurship",
+        "institution": "Daffodil International University",
+        "location": "Dhaka, Bangladesh",
+        "startDate": "2014",
+        "endDate": "2018",
+        "grade": "CGPA: 3.8/4.0",
+        "honors": [
+          "Entrepreneur of the Year (University Award)",
+          "Best Business Model Canvas Award"
+        ],
+        "relevantCourses": [
+          "Venture Capital & Seed Funding",
+          "Digital Entrepreneurship",
+          "Business Strategy & Planning",
+          "Marketing Management",
+          "E-commerce Operations",
+          "Financial Accounting"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Digital Marketing & Strategy Certification",
+        "issuer": "Google",
+        "issueDate": "2023-01",
+        "credentialID": "GOOGLE-XXXXX"
+      },
+      {
+        "name": "Professional Project Management Certificate",
+        "issuer": "IBM",
+        "issueDate": "2022-08"
+      }
+    ],
+    "onlineLearning": [
+      "Venture Capital Fundamentals",
+      "Growth Hacking Strategies",
+      "Advanced Business Analytics",
+      "E-commerce Expansion Planning"
+    ]
+  },
+  "skills": {
+    "programmingLanguages": {
+      "expert": [
+        "JavaScript",
+        "TypeScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "proficient": [
+        "Python",
+        "PHP",
+        "SQL"
+      ],
+      "familiar": [
+        "Java",
+        "C++",
+        "Go"
+      ]
+    },
+    "frontend": {
+      "frameworks": [
+        {
+          "name": "React.js",
+          "level": "Expert",
+          "experience": "5 years",
+          "projects": 100
+        },
+        {
+          "name": "Next.js",
+          "level": "Advanced",
+          "experience": "3 years",
+          "projects": 40
+        },
+        {
+          "name": "Vue.js",
+          "level": "Intermediate",
+          "experience": "2 years",
+          "projects": 20
+        }
+      ],
+      "styling": [
+        "Tailwind CSS",
+        "Bootstrap",
+        "Material-UI",
+        "Styled Components",
+        "SASS/SCSS",
+        "CSS Modules"
+      ],
+      "stateManagement": [
+        "Redux",
+        "Redux Toolkit",
+        "Zustand",
+        "Context API",
+        "Recoil"
+      ],
+      "buildTools": [
+        "Vite",
+        "Webpack",
+        "Babel",
+        "ESLint",
+        "Prettier"
+      ]
+    },
+    "backend": {
+      "runtime": [
+        "Node.js",
+        "Express.js",
+        "Nest.js"
+      ],
+      "databases": [
+        {
+          "name": "MongoDB",
+          "level": "Advanced",
+          "type": "NoSQL"
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "Advanced",
+          "type": "SQL"
+        },
+        {
+          "name": "MySQL",
+          "level": "Intermediate",
+          "type": "SQL"
+        },
+        {
+          "name": "Redis",
+          "level": "Intermediate",
+          "type": "Cache"
+        },
+        {
+          "name": "Firebase Firestore",
+          "level": "Advanced",
+          "type": "NoSQL"
+        }
+      ],
+      "apis": [
+        "RESTful APIs",
+        "GraphQL",
+        "WebSockets",
+        "gRPC"
+      ],
+      "authentication": [
+        "JWT",
+        "OAuth 2.0",
+        "Passport.js",
+        "Firebase Auth"
+      ]
+    },
+    "cloud": {
+      "cloudPlatforms": [
+        {
+          "name": "AWS",
+          "services": [
+            "EC2",
+            "S3",
+            "Lambda",
+            "RDS",
+            "CloudFront",
+            "Route 53"
+          ]
+        },
+        {
+          "name": "Google Cloud Platform",
+          "services": [
+            "Compute Engine",
+            "Cloud Storage",
+            "Cloud Functions"
+          ]
+        },
+        {
+          "name": "Firebase",
+          "services": [
+            "Hosting",
+            "Authentication",
+            "Firestore",
+            "Cloud Functions",
+            "Storage"
+          ]
+        },
+        {
+          "name": "Vercel",
+          "services": [
+            "Hosting",
+            "Serverless Functions"
+          ]
+        },
+        {
+          "name": "Netlify",
+          "services": [
+            "Hosting",
+            "Forms",
+            "Functions"
+          ]
+        }
+      ],
+      "devOps": [
+        "Docker",
+        "GitHub Actions",
+        "CI/CD Pipelines",
+        "Nginx",
+        "PM2"
+      ],
+      "versionControl": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Bitbucket"
+      ]
+    },
+    "tools": {
+      "design": [
+        "Figma",
+        "Adobe XD",
+        "Photoshop",
+        "Illustrator",
+        "Canva"
+      ],
+      "projectManagement": [
+        "Jira",
+        "Trello",
+        "Asana",
+        "Notion",
+        "ClickUp"
+      ],
+      "communication": [
+        "Slack",
+        "Discord",
+        "Microsoft Teams",
+        "Zoom"
+      ],
+      "testing": [
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Postman",
+        "Selenium"
+      ],
+      "analytics": [
+        "Google Analytics",
+        "Google Tag Manager",
+        "Hotjar",
+        "SEMrush",
+        "Ahrefs"
+      ]
+    },
+    "specialized": {
+      "seo": [
+        "On-page SEO",
+        "Technical SEO",
+        "Schema Markup",
+        "Core Web Vitals Optimization",
+        "Keyword Research",
+        "Link Building",
+        "Google Search Console",
+        "Bing Webmaster Tools"
+      ],
+      "cms": [
+        "WordPress",
+        "Shopify",
+        "WooCommerce",
+        "Contentful",
+        "Strapi",
+        "Sanity"
+      ],
+      "ecommerce": [
+        "Shopify Development",
+        "WooCommerce Customization",
+        "Payment Gateway Integration",
+        "Inventory Management"
+      ],
+      "mobile": [
+        "React Native (Basic)",
+        "Progressive Web Apps (PWA)",
+        "Responsive Design",
+        "Mobile-First Development"
+      ]
+    }
+  },
+  "values": {
+    "list": [
+      {
+        "name": "Quality Over Quantity",
+        "description": "I prioritize delivering exceptional work over rushing projects. Every detail matters."
+      },
+      {
+        "name": "Continuous Learning",
+        "description": "Technology evolves rapidly. I commit to learning new tools, frameworks, and best practices every day."
+      },
+      {
+        "name": "Transparent Communication",
+        "description": "Clear, honest communication builds trust. I keep clients informed at every stage of development."
+      },
+      {
+        "name": "User-First Mindset",
+        "description": "Beautiful code means nothing if users struggle. I design and build with empathy and accessibility in mind."
+      },
+      {
+        "name": "Ownership & Accountability",
+        "description": "I take full responsibility for my work and stand behind everything I deliver."
+      }
+    ],
+    "philosophy": "I believe in building digital products that solve real problems and create genuine value. My approach combines technical excellence with user-centric design, always keeping the end user's needs at the forefront.\n\nEvery line of code I write is an investment in quality, maintainability, and scalability. I don't just build for today—I build for tomorrow.",
+    "approach": [
+      "Understand: Deep dive into requirements and business goals",
+      "Plan: Create detailed technical specifications and timelines",
+      "Design: Craft intuitive user experiences and system architecture",
+      "Develop: Write clean, efficient, and well-documented code",
+      "Test: Rigorous testing across devices and scenarios",
+      "Deploy: Smooth launches with monitoring and support",
+      "Iterate: Continuous improvement based on feedback and data"
+    ]
+  },
+  "achievements": {
+    "freelancePlatforms": [
+      {
+        "platform": "Fiverr",
+        "badges": [
+          "Level 2 Seller",
+          "Rising Talent",
+          "Fast Delivery"
+        ],
+        "milestone": "150+ orders completed with 5.0 average rating"
+      },
+      {
+        "platform": "Upwork",
+        "badges": [
+          "Top Rated",
+          "100% Job Success",
+          "Rising Talent"
+        ],
+        "milestone": "98% job success score, $50k+ earned"
+      },
+      {
+        "platform": "Freelancer",
+        "badges": [
+          "Preferred Freelancer",
+          "Annual Top Rated"
+        ],
+        "milestone": "80+ projects with 4.9/5 rating"
+      }
+    ],
+    "professionalMilestones": [
+      "Led team of 5 developers at Joldisoft Technologies",
+      "Launched 10+ successful products for international clients",
+      "Mentored 20+ junior developers",
+      "Speaker at local tech meetups and workshops",
+      "Contributed to 15+ open-source projects"
+    ],
+    "businessMilestones": [
+      "Generated $100,000+ in freelance revenue",
+      "Served 150+ satisfied clients globally",
+      "Maintained 99% client satisfaction rate",
+      "Built recurring revenue stream with retainer clients",
+      "Established personal brand in local tech community"
+    ]
+  },
+  "funFacts": {
+    "facts": [
+      "Can type 80+ words per minute",
+      "Built my first website at age 16",
+      "Solved 500+ coding challenges on LeetCode",
+      "Coffee enthusiast - consume 4 cups daily while coding",
+      "Night owl - most productive between 10 PM - 2 AM",
+      "Can debug code faster with a rubber duck 🦆"
+    ],
+    "hobbies": [
+      "Contributing to open-source projects",
+      "Writing technical blog posts",
+      "Teaching coding to beginners",
+      "Reading tech books and articles",
+      "Playing strategy video games",
+      "Photography (mostly tech and nature)",
+      "Traveling and exploring new places"
+    ],
+    "favoriteTools": [
+      "Editor: VS Code with custom theme",
+      "Terminal: iTerm2 with Oh My Zsh",
+      "Browser: Chrome with 50+ tabs open",
+      "Design: Figma for everything",
+      "Music: Lo-fi beats while coding"
+    ],
+    "quote": "Code is like humor. When you have to explain it, it's bad. — Cory House"
+  },
+  "stats": {
+    "career": {
+      "yearsOfExperience": 6,
+      "totalProjects": 280,
+      "linesOfCodeWritten": "500,000+",
+      "coffeeConsumed": "∞",
+      "happyClients": 150,
+      "codeReviews": 500,
+      "bugsSquashed": "Too many to count",
+      "sleeplessNights": "Worth it"
+    },
+    "technical": {
+      "githubContributions": "1,200+ in the last year",
+      "stackOverflowReputation": "2,500+",
+      "blogPageViews": "25,000+",
+      "certificationsEarned": 8,
+      "openSourceContributions": 15
+    },
+    "business": {
+      "totalRevenue": "$150,000+",
+      "averageProjectValue": "$3,500",
+      "repeatClientRate": "45%",
+      "projectSuccessRate": "98%",
+      "onTimeDelivery": "95%"
+    }
+  },
+  "speaking": {
+    "talks": [
+      {
+        "title": "Modern React Patterns for Scalable Applications",
+        "event": "Dhaka Web Developers Meetup",
+        "date": "2023-09",
+        "audience": 100
+      },
+      {
+        "title": "Freelancing Success: From Side Hustle to Full-Time",
+        "event": "Tech Career Workshop",
+        "date": "2023-06",
+        "audience": 50
+      },
+      {
+        "title": "Building Lightning-Fast Web Apps",
+        "event": "Local Developer Conference",
+        "date": "2023-03",
+        "audience": 200
+      }
+    ],
+    "workshops": [
+      "React Fundamentals (8-week course, 30 students)",
+      "Full-Stack Development Bootcamp (12-week intensive)",
+      "SEO for Developers (One-day workshop)"
+    ],
+    "contentCreation": {
+      "blogPosts": "25+ technical articles",
+      "youtubeVideos": "15 coding tutorials (if applicable)",
+      "podcast": "Guest on 3 tech podcasts"
+    }
+  },
+  "contactPreferences": {
+    "preferredContact": "Email or WhatsApp",
+    "responseTime": "Within 24 hours on weekdays",
+    "timezone": "GMT+6 (Asia/Dhaka)",
+    "workingHours": "9:00 AM - 9:00 PM (flexible)",
+    "availableFor": [
+      "Freelance projects",
+      "Consulting & technical advisory",
+      "Speaking engagements",
+      "Technical mentorship",
+      "Full-time opportunities (remote)"
+    ],
+    "notAvailableFor": [
+      "Projects with unrealistic deadlines",
+      "Spec work or 'test projects' without payment",
+      "Projects involving illegal/unethical practices"
+    ]
+  }
+}

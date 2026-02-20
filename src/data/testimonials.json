@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "clientName": "Sarah Johnson",
+        "clientRole": "CEO",
+        "clientCompany": "TechVision Inc",
+        "clientPhoto": "/client1.jpg",
+        "rating": 5,
+        "text": "Babul exceeded our expectations in every way. His technical expertise and problem-solving skills helped us launch our platform ahead of schedule. Communication was excellent throughout the project.",
+        "project": "E-commerce Platform",
+        "platform": "Upwork",
+        "date": "2023-10"
+    },
+    {
+        "id": 2,
+        "clientName": "Michael Chen",
+        "clientRole": "Product Manager",
+        "clientCompany": "PropTech Solutions",
+        "clientPhoto": "/client2.jpg",
+        "rating": 5,
+        "text": "Working with Babul was a game-changer for our business. He transformed our outdated system into a modern, scalable solution. Highly recommend for any complex web development project!",
+        "project": "Real Estate Management System",
+        "platform": "Fiverr",
+        "date": "2023-07"
+    },
+    {
+        "id": 3,
+        "clientName": "Dr. Emily Rodriguez",
+        "clientRole": "Medical Director",
+        "clientCompany": "HealthFirst Clinics",
+        "clientPhoto": "/client3.jpg",
+        "rating": 5,
+        "text": "Babul's attention to detail and understanding of healthcare requirements was impressive. The appointment system he built has streamlined our operations significantly. A true professional!",
+        "project": "Healthcare Booking Platform",
+        "platform": "Upwork",
+        "date": "2023-04"
+    },
+    {
+        "id": 4,
+        "clientName": "James Anderson",
+        "clientRole": "Founder",
+        "clientCompany": "LearnHub",
+        "clientPhoto": "/client4.jpg",
+        "rating": 5,
+        "text": "Exceptional work! Babul built our entire LMS from scratch with features we didn't even know we needed. His proactive approach and technical knowledge are top-notch.",
+        "project": "EdTech Learning Platform",
+        "platform": "Freelancer",
+        "date": "2022-12"
+    },
+    {
+        "id": 5,
+        "clientName": "Maria Garcia",
+        "clientRole": "Operations Manager",
+        "clientCompany": "Flavor Street Restaurants",
+        "clientPhoto": "/client5.jpg",
+        "rating": 5,
+        "text": "Babul delivered a comprehensive restaurant management system that has revolutionized how we operate. Orders are smoother, delivery is faster, and customers are happier. Worth every penny!",
+        "project": "Restaurant Management System",
+        "platform": "Fiverr",
+        "date": "2024-01"
+    },
+    {
+        "id": 6,
+        "clientName": "David Thompson",
+        "clientRole": "Marketing Director",
+        "clientCompany": "Digital Dynamics",
+        "clientPhoto": "/client6.jpg",
+        "rating": 5,
+        "text": "Our website's SEO improved dramatically after Babul's optimizations. Page speed increased, rankings went up, and traffic doubled. He knows his stuff inside out!",
+        "project": "SEO Optimization",
+        "platform": "Upwork",
+        "date": "2023-08"
+    }
+]

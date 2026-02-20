@@ -1,0 +1,290 @@
+{
+    "featured": [
+        {
+            "id": 1,
+            "title": "E-commerce Platform for Fashion Brand",
+            "category": "E-commerce",
+            "client": "International Fashion Brand",
+            "date": "2023-09",
+            "status": "Live",
+            "description": "Developed a full-featured e-commerce platform with custom product configurator, advanced filtering, and seamless checkout experience.",
+            "shortDescription": "Modern e-commerce solution with custom product builder and inventory management",
+            "features": [
+                "Custom product configurator",
+                "Advanced search and filtering",
+                "Real-time inventory management",
+                "Multi-currency support",
+                "Payment gateway integration (Stripe, PayPal)",
+                "Order tracking system",
+                "Admin dashboard with analytics",
+                "Email automation for orders"
+            ],
+            "technologies": [
+                "React",
+                "Next.js",
+                "Node.js",
+                "MongoDB",
+                "Stripe API",
+                "AWS S3",
+                "Vercel"
+            ],
+            "images": [
+                "/project1-hero.jpg",
+                "/project1-screenshot1.jpg",
+                "/project1-screenshot2.jpg"
+            ],
+            "metrics": {
+                "pageLoadTime": "1.2s",
+                "conversionRate": "+35%",
+                "mobileTraffic": "65%",
+                "customerSatisfaction": "4.8/5"
+            },
+            "liveUrl": "https://example-fashion.com",
+            "githubUrl": null,
+            "caseStudyUrl": "/case-studies/fashion-ecommerce"
+        },
+        {
+            "id": 2,
+            "title": "Real Estate Property Management System",
+            "category": "Web Application",
+            "client": "Real Estate Agency",
+            "date": "2023-06",
+            "status": "Live",
+            "description": "Built a comprehensive property management system with virtual tours, automated listings, and CRM integration.",
+            "shortDescription": "Complete property management solution with virtual tours and automated workflows",
+            "features": [
+                "Property listing management",
+                "Virtual 360° tours",
+                "Advanced search with map integration",
+                "Lead management CRM",
+                "Document management",
+                "Appointment scheduling",
+                "Email and SMS notifications",
+                "Analytics dashboard"
+            ],
+            "technologies": [
+                "React",
+                "TypeScript",
+                "Node.js",
+                "PostgreSQL",
+                "Google Maps API",
+                "Twilio",
+                "AWS"
+            ],
+            "images": [
+                "/project2-hero.jpg",
+                "/project2-dashboard.jpg",
+                "/project2-mobile.jpg"
+            ],
+            "metrics": {
+                "propertiesManaged": "500+",
+                "dailyUsers": "1000+",
+                "leadConversion": "+40%"
+            },
+            "liveUrl": "https://example-realestate.com",
+            "githubUrl": null,
+            "caseStudyUrl": "/case-studies/real-estate-system"
+        },
+        {
+            "id": 3,
+            "title": "Healthcare Appointment Booking Platform",
+            "category": "Healthcare",
+            "client": "Medical Clinic Network",
+            "date": "2023-03",
+            "status": "Live",
+            "description": "Created a patient-centric appointment booking system with telemedicine capabilities and EMR integration.",
+            "shortDescription": "Patient booking system with telemedicine and EMR integration",
+            "features": [
+                "Online appointment booking",
+                "Video consultation (telemedicine)",
+                "Patient portal with health records",
+                "Doctor availability management",
+                "Prescription management",
+                "Payment processing",
+                "SMS/Email reminders",
+                "Insurance verification"
+            ],
+            "technologies": [
+                "React",
+                "Next.js",
+                "Node.js",
+                "MongoDB",
+                "WebRTC",
+                "Stripe",
+                "Twilio",
+                "HIPAA Compliant Hosting"
+            ],
+            "images": [
+                "/project3-hero.jpg",
+                "/project3-booking.jpg",
+                "/project3-video.jpg"
+            ],
+            "metrics": {
+                "appointmentsBooked": "10,000+",
+                "patientSatisfaction": "4.9/5",
+                "noShowReduction": "-50%"
+            },
+            "liveUrl": "https://example-healthcare.com",
+            "githubUrl": null,
+            "caseStudyUrl": "/case-studies/healthcare-booking"
+        },
+        {
+            "id": 4,
+            "title": "EdTech Learning Management System",
+            "category": "Education",
+            "client": "Online Education Platform",
+            "date": "2022-11",
+            "status": "Live",
+            "description": "Developed an interactive LMS with course management, live classes, assessments, and progress tracking.",
+            "shortDescription": "Interactive learning platform with live classes and gamified progress tracking",
+            "features": [
+                "Course creation and management",
+                "Live video classes (Zoom integration)",
+                "Interactive quizzes and assessments",
+                "Progress tracking and certificates",
+                "Discussion forums",
+                "Gamification (badges, leaderboards)",
+                "Mobile learning app",
+                "Payment and subscription management"
+            ],
+            "technologies": [
+                "React",
+                "Node.js",
+                "MongoDB",
+                "Zoom API",
+                "Stripe",
+                "Socket.io",
+                "AWS"
+            ],
+            "images": [
+                "/project4-hero.jpg",
+                "/project4-courses.jpg",
+                "/project4-live-class.jpg"
+            ],
+            "metrics": {
+                "students": "5,000+",
+                "courses": "200+",
+                "completionRate": "78%",
+                "satisfaction": "4.7/5"
+            },
+            "liveUrl": "https://example-edtech.com",
+            "githubUrl": null,
+            "caseStudyUrl": "/case-studies/edtech-lms"
+        },
+        {
+            "id": 5,
+            "title": "Restaurant Management & Delivery System",
+            "category": "Food & Beverage",
+            "client": "Restaurant Chain",
+            "date": "2023-12",
+            "status": "Live",
+            "description": "Built an all-in-one restaurant management system with online ordering, delivery tracking, and kitchen management.",
+            "shortDescription": "Complete restaurant solution with ordering, delivery, and kitchen management",
+            "features": [
+                "Online ordering (web & mobile)",
+                "Real-time delivery tracking",
+                "Kitchen display system",
+                "Table reservation",
+                "Menu management",
+                "Inventory tracking",
+                "POS integration",
+                "Customer loyalty program"
+            ],
+            "technologies": [
+                "React",
+                "React Native",
+                "Node.js",
+                "PostgreSQL",
+                "Google Maps API",
+                "Firebase",
+                "Stripe"
+            ],
+            "images": [
+                "/project5-hero.jpg",
+                "/project5-app.jpg",
+                "/project5-kitchen.jpg"
+            ],
+            "metrics": {
+                "orders": "50,000+",
+                "restaurants": "15",
+                "deliveryTime": "-20%",
+                "customerRetention": "+45%"
+            },
+            "liveUrl": "https://example-restaurant.com",
+            "githubUrl": null,
+            "caseStudyUrl": "/case-studies/restaurant-system"
+        }
+    ],
+    "additional": [
+        {
+            "id": 6,
+            "title": "Corporate Website for Tech Startup",
+            "category": "Corporate Website",
+            "technologies": [
+                "React",
+                "Next.js",
+                "Tailwind CSS",
+                "Framer Motion"
+            ],
+            "thumbnail": "/project6-thumb.jpg",
+            "shortDescription": "Modern corporate website with animations and CMS integration",
+            "liveUrl": "https://example-tech-startup.com"
+        },
+        {
+            "id": 7,
+            "title": "Fitness Tracking Mobile App",
+            "category": "Mobile App",
+            "technologies": [
+                "React Native",
+                "Firebase",
+                "Redux"
+            ],
+            "thumbnail": "/project7-thumb.jpg",
+            "shortDescription": "Workout tracking app with social features and progress analytics",
+            "liveUrl": null,
+            "githubUrl": "https://github.com/babulhossen/fitness-tracker"
+        },
+        {
+            "id": 8,
+            "title": "Inventory Management Dashboard",
+            "category": "Dashboard",
+            "technologies": [
+                "React",
+                "TypeScript",
+                "Chart.js",
+                "Node.js"
+            ],
+            "thumbnail": "/project8-thumb.jpg",
+            "shortDescription": "Real-time inventory tracking with predictive analytics",
+            "liveUrl": "https://example-inventory.com"
+        },
+        {
+            "id": 9,
+            "title": "Social Media Analytics Tool",
+            "category": "Web Application",
+            "technologies": [
+                "React",
+                "Python",
+                "Django",
+                "PostgreSQL"
+            ],
+            "thumbnail": "/project9-thumb.jpg",
+            "shortDescription": "Social media performance tracking across multiple platforms",
+            "liveUrl": "https://example-analytics.com"
+        },
+        {
+            "id": 10,
+            "title": "Event Management Platform",
+            "category": "Web Application",
+            "technologies": [
+                "React",
+                "Node.js",
+                "MongoDB",
+                "Stripe"
+            ],
+            "thumbnail": "/project10-thumb.jpg",
+            "shortDescription": "Event ticketing and management with QR code check-in",
+            "liveUrl": "https://example-events.com"
+        }
+    ]
+}
